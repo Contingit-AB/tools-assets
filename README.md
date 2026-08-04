@@ -27,6 +27,18 @@ söka manuellt via kugghjulet ⚙ → Uppdateringar.
 - Windows 10 1809 (build 17763) eller senare, x64
 - Inga förinstallerade beroenden — paketet är självständigt
 
+### Kodsignering (interna maskiner)
+
+Releaserna signeras med Contingit AB:s interna certifikat
+([ContingitAB-CodeSign.cer](ContingitAB-CodeSign.cer)). Installera det som
+betrott på företagets datorer så verifieras utgivare och integritet
+(kör i en administratörs-PowerShell):
+
+```powershell
+Import-Certificate -FilePath .\ContingitAB-CodeSign.cer -CertStoreLocation Cert:\LocalMachine\Root
+Import-Certificate -FilePath .\ContingitAB-CodeSign.cer -CertStoreLocation Cert:\LocalMachine\TrustedPublisher
+```
+
 ---
 
 © Contingit AB. Alla rättigheter förbehållna. Se [COPYRIGHT](COPYRIGHT).
