@@ -27,12 +27,6 @@ söka manuellt via kugghjulet ⚙ → Uppdateringar.
 - Windows 10 1809 (build 17763) eller senare, x64
 - Inga förinstallerade beroenden — paketet är självständigt
 
-### Kodsignering
-
-Releaserna är signerade med ett publikt betrott certifikat (Azure Trusted
-Signing). Windows verifierar utgivare och integritet utan att något
-certifikat behöver installeras.
-
 ---
 
 © Contingit AB. Alla rättigheter förbehållna. Se [COPYRIGHT](COPYRIGHT).
